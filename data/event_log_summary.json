@@ -1,0 +1,138 @@
+{
+  "dataset": "BPI Challenge 2012",
+  "process": "Loan Application Process",
+  "source": "Dutch Financial Institute",
+  "statistics": {
+    "total_cases": 262200,
+    "total_events": 262200,
+    "avg_events_per_case": 1.0,
+    "unique_activities": 24,
+    "unique_resources": 69,
+    "unique_lifecycle_transitions": 3
+  },
+  "activities": {
+    "W_Completeren aanvraag": {
+      "count": 54850,
+      "percentage": 20.92
+    },
+    "W_Nabellen offertes": {
+      "count": 52016,
+      "percentage": 19.84
+    },
+    "W_Nabellen incomplete dossiers": {
+      "count": 25190,
+      "percentage": 9.61
+    },
+    "W_Valideren aanvraag": {
+      "count": 20809,
+      "percentage": 7.94
+    },
+    "W_Afhandelen leads": {
+      "count": 16566,
+      "percentage": 6.32
+    },
+    "A_SUBMITTED": {
+      "count": 13087,
+      "percentage": 4.99
+    },
+    "A_PARTLYSUBMITTED": {
+      "count": 13087,
+      "percentage": 4.99
+    },
+    "A_DECLINED": {
+      "count": 7635,
+      "percentage": 2.91
+    },
+    "A_PREACCEPTED": {
+      "count": 7367,
+      "percentage": 2.81
+    },
+    "O_SELECTED": {
+      "count": 7030,
+      "percentage": 2.68
+    },
+    "O_CREATED": {
+      "count": 7030,
+      "percentage": 2.68
+    },
+    "O_SENT": {
+      "count": 7030,
+      "percentage": 2.68
+    },
+    "A_ACCEPTED": {
+      "count": 5113,
+      "percentage": 1.95
+    },
+    "A_FINALIZED": {
+      "count": 5015,
+      "percentage": 1.91
+    },
+    "O_CANCELLED": {
+      "count": 3655,
+      "percentage": 1.39
+    },
+    "O_SENT_BACK": {
+      "count": 3454,
+      "percentage": 1.32
+    },
+    "A_CANCELLED": {
+      "count": 2807,
+      "percentage": 1.07
+    },
+    "A_REGISTERED": {
+      "count": 2246,
+      "percentage": 0.86
+    },
+    "A_APPROVED": {
+      "count": 2246,
+      "percentage": 0.86
+    },
+    "A_ACTIVATED": {
+      "count": 2246,
+      "percentage": 0.86
+    },
+    "O_ACCEPTED": {
+      "count": 2243,
+      "percentage": 0.86
+    },
+    "O_DECLINED": {
+      "count": 802,
+      "percentage": 0.31
+    },
+    "W_Beoordelen fraude": {
+      "count": 664,
+      "percentage": 0.25
+    },
+    "W_Wijzigen contractgegevens": {
+      "count": 12,
+      "percentage": 0.0
+    }
+  },
+  "top_resources": {
+    "112": 45687,
+    "NaN": 18010,
+    "11169": 7825,
+    "10138": 7690,
+    "11181": 7551,
+    "10861": 7382,
+    "10609": 7049,
+    "10913": 6842,
+    "11189": 6778,
+    "11180": 6777,
+    "11119": 6712,
+    "10909": 6558,
+    "10972": 6316,
+    "11203": 6294,
+    "11201": 5995,
+    "10982": 5989,
+    "11122": 5591,
+    "11049": 5441,
+    "10629": 4975,
+    "10910": 4787
+  },
+  "lifecycle_transitions": {
+    "COMPLETE": 164506,
+    "START": 71376,
+    "SCHEDULE": 26318
+  }
+}
